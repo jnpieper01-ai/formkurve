@@ -1,5 +1,7 @@
 # Formkurve
 
+**App öffnen:** https://jnpieper01-ai.github.io/formkurve/
+
 Trainings-App für einen 15-Wochen-Plan (Bankdrücken plus Laufen, Rad und optional Kraulen) mit Verlauf, Bestwerten und Analyse. Läuft im Browser, auf dem iPhone auch als App auf dem Home-Bildschirm.
 
 **Deine Daten bleiben auf deinem Gerät.** Es gibt keinen Server und kein Konto. Alles, was du einträgst oder importierst, speichert der Browser auf deinem Gerät. Jede Person, die den Link öffnet, hat ihre eigenen, leeren Daten.
